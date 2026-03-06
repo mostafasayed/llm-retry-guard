@@ -1,0 +1,49 @@
+{
+  "name": "llm-retry-guard",
+  "version": "0.1.0",
+  "description": "Safe, configurable retry wrapper for LLM API calls.",
+  "license": "MIT",
+  "author": "Your Name <you@example.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/you/llm-retry-guard"
+  },
+  "homepage": "https://github.com/you/llm-retry-guard",
+  "keywords": [
+    "llm",
+    "retry",
+    "backoff",
+    "reliability",
+    "openai",
+    "anthropic"
+  ],
+  "sideEffects": false,
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "bun x tsc -p tsconfig.json",
+    "typecheck": "bun x tsc -p tsconfig.json --noEmit",
+    "test": "bun test",
+    "lint": "bun x biome lint ./src ./test",
+    "format": "bun x biome format --write ./src ./test",
+    "prepublishOnly": "bun run build && bun test && bun run lint && bun run typecheck"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^1.9.4",
+    "bun-types": "^1.1.44",
+    "typescript": "^5.6.3"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
