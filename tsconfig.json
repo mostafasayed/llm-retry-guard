@@ -10,9 +10,13 @@
     "strict": true,
     "skipLibCheck": true,
     "noEmitOnError": true,
-    "esModuleInterop": true
+    "esModuleInterop": true,
+    "types": [
+      "bun-types"
+    ]
   },
-  "types": ["bun-types"]
-  },
-  "include": ["src", "test"]
+  "include": [
+    "src",
+    "test"
+  ]
 }

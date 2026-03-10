@@ -12,7 +12,10 @@
     }
   },
   "files": {
-    "includes": ["src/**", "test/**"],
+    "include": [
+      "src/**",
+      "test/**"
+    ],
     "ignoreUnknown": true
   }
 }

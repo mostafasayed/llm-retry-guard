@@ -3,12 +3,12 @@
   "version": "0.1.0",
   "description": "Safe, configurable retry wrapper for LLM API calls.",
   "license": "MIT",
-  "author": "Your Name <you@example.com>",
+  "author": "Mostafa Hanafy <mostafa.s.hanafy@gmail.com>",
   "repository": {
     "type": "git",
-    "url": "https://github.com/you/llm-retry-guard"
+    "url": "https://github.com/mostafasayed/llm-retry-guard"
   },
-  "homepage": "https://github.com/you/llm-retry-guard",
+  "homepage": "https://github.com/mostafasayed/llm-retry-guard",
   "keywords": [
     "llm",
     "retry",
@@ -45,5 +45,8 @@
   },
   "engines": {
     "node": ">=18"
-  }
+  },
+  "trustedDependencies": [
+    "@biomejs/biome"
+  ]
 }
