@@ -1,5 +1,9 @@
 # llm-retry-guard
 
+![npm](https://img.shields.io/npm/v/llm-retry-guard)
+![npm downloads](https://img.shields.io/npm/dm/llm-retry-guard)
+![license](https://img.shields.io/npm/l/llm-retry-guard)
+
 A lightweight retry wrapper for LLM API calls. It provides safe, configurable retry logic for rate limits, transient server errors, and network issues—without duplicating retry logic across projects.
 
 ## Why
